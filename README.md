@@ -1,5 +1,5 @@
 [DISCLAMER]
-This is vibe coded project that I want to share for free.
+This is vibe coded project that I want to share.
 
 [DISCRIPTION]
 YouTube Downloader is a lightweight local desktop application built in Python that allows users to download YouTube media in high-quality formats through a simple and fast interface.
